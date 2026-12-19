@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" width="900" height="64">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00ff9c"/><stop offset=".5" stop-color="#00d4ff"/><stop offset="1" stop-color="#a66bff"/></linearGradient><clipPath id="c"><rect width="900" height="64" rx="12"/></clipPath></defs>
+<rect x=".5" y=".5" width="899" height="63" rx="12" fill="#0d1117" stroke="#1e2a44"/>
+<g clip-path="url(#c)"><rect x="-300" y="60" width="300" height="4" fill="url(#g)"><animate attributeName="x" values="-300;900" dur="3.5s" repeatCount="indefinite"/></rect></g>
+<text x="26" y="41" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="24" font-weight="800" fill="#00ff9c">&gt;</text>
+<text x="52" y="41" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="24" font-weight="800" fill="url(#g)">github_stats</text>
+<rect x="233" y="21" width="12" height="24" fill="#00ff9c"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="876" y="39" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#5c6b99" text-anchor="end">// numbers</text></svg>
