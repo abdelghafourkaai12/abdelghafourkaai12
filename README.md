@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="banner" width="100%"/>
+<img src="profile/assets/banner.svg" alt="banner" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=800&lines=Securing+networks+%7C+Building+full-stack+apps;SOC+Dashboards+%E2%80%A2+Nmap+%E2%80%A2+Wazuh+%E2%80%A2+Kali;React+%2B+FastAPI+%2B+TypeScript+%F0%9F%9A%80;TryHackMe+Pre+Security+%E2%9C%85+%E2%80%94+next+certs+loading...;%22Better+tools+for+a+safer+internet.%22" alt="Typing SVG" />
@@ -20,7 +20,7 @@
 
 ## 🖥️ `$ whoami`
 
-<img src="assets/terminal.svg" alt="terminal" width="100%"/>
+<img src="profile/assets/terminal.svg" alt="terminal" width="100%"/>
 
 > 🎓 Student / developer passionate about **cybersecurity** and **full-stack development**.
 > 🔭 Building tools for **network discovery**, **risk assessment** & **SOC monitoring**.
@@ -30,7 +30,7 @@
 
 ## ⚡ Tech Stack
 
-<img src="assets/stack-marquee.svg" alt="stack" width="100%"/>
+<img src="profile/assets/stack-marquee.svg" alt="stack" width="100%"/>
 
 <details open>
 <summary><b>📚 Full breakdown</b></summary>
@@ -54,7 +54,7 @@
 ## 🛡️ Featured Projects
 
 <div align="center">
-<img src="assets/soc-dashboard.svg" alt="soc dashboard" width="100%"/>
+<img src="profile/assets/soc-dashboard.svg" alt="soc dashboard" width="100%"/>
 </div>
 
 ### 🔎 Network Discovery & Security Assessment Tool
@@ -77,7 +77,7 @@
 - 🔐 **Failed login detection** (brute-force patterns)
 - 📊 **SOC dashboard** for alerts, hosts and risk level
 
-<img src="assets/alert-feed.svg" alt="alert feed" width="100%"/>
+<img src="profile/assets/alert-feed.svg" alt="alert feed" width="100%"/>
 
 ---
 
