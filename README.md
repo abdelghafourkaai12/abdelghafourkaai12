@@ -1,87 +1,120 @@
-# Abdelghafour Kaaious
+<div align="center">
 
-**Cyber Security Enthusiast** · Networking · Linux · Security Monitoring (SIEM)
+<img src="assets/banner.svg" alt="banner" width="100%"/>
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=800&lines=Securing+networks+%7C+Building+full-stack+apps;SOC+Dashboards+%E2%80%A2+Nmap+%E2%80%A2+Wazuh+%E2%80%A2+Kali;React+%2B+FastAPI+%2B+TypeScript+%F0%9F%9A%80;TryHackMe+Pre+Security+%E2%9C%85+%E2%80%94+next+certs+loading...;%22Better+tools+for+a+safer+internet.%22" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Cybersecurity-00ff9c?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+<img src="https://img.shields.io/badge/Full--Stack-00d4ff?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/SOC_Analyst-a66bff?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-000?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://komarev.com/ghpvc/?username=abdelghafourkaai12&label=Profile+views&color=00ff9c&style=for-the-badge" />
+
+</div>
+
+---
+
+## 🖥️ `$ whoami`
+
+<img src="assets/terminal.svg" alt="terminal" width="100%"/>
+
+> 🎓 Student / developer passionate about **cybersecurity** and **full-stack development**.
+> 🔭 Building tools for **network discovery**, **risk assessment** & **SOC monitoring**.
+> 🌍 Based in Morocco 🇲🇦 — open to internships, collabs & open-source.
+
+---
+
+## ⚡ Tech Stack
+
+<img src="assets/stack-marquee.svg" alt="stack" width="100%"/>
+
+<details open>
+<summary><b>📚 Full breakdown</b></summary>
+
+| Category | Technologies |
+|---|---|
+| **Languages** | Python · JavaScript · TypeScript · Java · C · C++ · PHP · SQL / PL-SQL |
+| **Frameworks** | React · Next.js · Node.js · Express · Django · Symfony · FastAPI · Tailwind CSS · Bootstrap |
+| **Databases** | PostgreSQL · MySQL · Oracle · SQL Server · SQLite |
+| **Security & Infra** | Kali Linux · Wazuh · Docker · PowerShell · Nmap / Npcap · Linux |
+| **Tools & methods** | Git / GitHub · REST APIs · JWT · UML · MVC · Agile / Scrum |
+
+</details>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=py,js,ts,java,c,cpp,php,react,nextjs,nodejs,express,django,symfony,fastapi,tailwind,bootstrap,postgres,mysql,sqlite,git,github,linux,docker,vite,powershell&perline=13" />
+</div>
+
+---
+
+## 🛡️ Featured Projects
+
+<div align="center">
+<img src="assets/soc-dashboard.svg" alt="soc dashboard" width="100%"/>
+</div>
+
+### 🔎 Network Discovery & Security Assessment Tool
+> Scans a network, finds live hosts and open ports, scores the risk and generates security recommendations + Excel reports.
+
+- 🔌 **Backend:** Python · FastAPI · python-nmap · SQLite · Pydantic · OpenPyXL
+- 🎨 **Frontend:** React 19 · TypeScript · Vite · Tailwind CSS · Axios · Recharts · Lucide React
+- 🧰 **Tools:** Nmap / Npcap · Git · GitHub
+- ✨ **Features:** network discovery · port scanning · risk assessment · security recommendations · export to Excel
+
+[![Repos](https://img.shields.io/badge/See_my_repositories-00ff9c?style=for-the-badge&logo=github&logoColor=black)](https://github.com/abdelghafourkaai12?tab=repositories)
+
+<br/>
+
+### 🚨 SOC Home Lab — Detection & Monitoring
+> Home lab to simulate a SOC: collect logs, detect threats and visualise everything in a dashboard.
+
+- 🐉 **Kali Linux** (attacker) + **Wazuh** (SIEM) + **Docker** + **PowerShell** scripts
+- 🔌 **USB monitoring** & **USB threat detection**
+- 🔐 **Failed login detection** (brute-force patterns)
+- 📊 **SOC dashboard** for alerts, hosts and risk level
+
+<img src="assets/alert-feed.svg" alt="alert feed" width="100%"/>
+
+---
+
+## 🏆 Certifications & Learning Path
+
+| Status | Certification / Path |
+|:--:|---|
+| ✅ | **TryHackMe — Pre Security** |
+| 🔄 | _(zid hna certif jdida dyalek)_ |
+| 🎯 | _(next goal)_ |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=abdelghafourkaai12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00d4ff&ring_color=a66bff" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdelghafourkaai12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c" />
+
+<img src="https://streak-stats.demolab.com?user=abdelghafourkaai12&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff9c&fire=ff5c7a&currStreakLabel=00ff9c" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abdelghafourkaai12&bg_color=0d1117&color=00ff9c&line=a66bff&point=ffffff&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdelghafourkaai12)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelghafour-kaaious-302982372)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Abdok12)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelghafourkaaious123@gmail.com)
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&text=Beautiful.%20Expressive.%20Mine.&fontSize=22&fontColor=ffffff&animation=twinkling" width="100%"/>
 
-### 🧭 About Me
-
-- 🔐 Engineering student focused on **Cyber Security**, currently progressing through **TryHackMe**'s learning paths
-- ✅ Completed **Pre Security** (Certified SEC0) — now working through **Cyber Security 101**
-- 🛡️ Hands-on experience designing a **SIEM monitoring solution** during an engineering internship
-- 🐧 Comfortable with **Linux** and **Windows Server** environments
-- 🌐 Solid foundation in **Networking** — OSI/TCP-IP models, routing, DNS, subnetting, protocols
-- 📍 Based in Morocco — Computer & Network Engineering (EMSI)
-
----
-
-### 🛠️ Skills & Tools
-
-**Security & Monitoring**
-
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
-![SIEM](https://img.shields.io/badge/SIEM-1E293B?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-black?style=for-the-badge&logo=nmap&logoColor=white)
-![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge)
-![Shodan](https://img.shields.io/badge/Shodan-F00000?style=for-the-badge)
-
-**Networking**
-
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge&logo=cisco&logoColor=white)
-![DNS](https://img.shields.io/badge/DNS-003545?style=for-the-badge)
-![Firewalls](https://img.shields.io/badge/Firewalls-C1272D?style=for-the-badge)
-![VPN](https://img.shields.io/badge/VPN%20%2F%20IPSec-00599C?style=for-the-badge)
-
-**Systems & Infrastructure**
-
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-**Scripting & Tools**
-
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 🚀 Featured Project
-
-#### 🛡️ Wazuh SIEM — Security Monitoring & USB Device Detection
-**Engineering internship project — Office Chérifien des Phosphates (OCP), 2026**
-
-Designed and implemented a security monitoring and incident detection prototype based on the open-source **Wazuh** platform, addressing the need to centralize and detect several categories of Windows security events.
-
-**What it does:**
-- 🔌 **USB Monitoring** — detects USB device connections in real time via a custom PowerShell agent
-- 🦠 **USB Threat Detection** — triggers a **Microsoft Defender** scan on every new device and converts the result into a Wazuh event (validated using the industry-standard **EICAR** test file)
-- 🔑 **Failed Login Monitoring** — tracks failed authentication attempts via Windows Security Events
-- 👤 **User Account Monitoring** — supervises account lifecycle events (Create / Enable / Disable / Delete)
-- 📊 **SOC Dashboard** — custom Wazuh dashboard with widgets for alert severity, authentication timeline, top triggered rules, and USB activity
-
-**Architecture & stack:**
-`Wazuh (Manager · Indexer · Dashboard)` · `Docker / Docker Compose` · `PowerShell` · `Windows Event Logs` · `Microsoft Defender` · `Kali Linux` · `VMware`
-
-The Windows endpoint runs the Wazuh agent alongside a PowerShell USB monitoring script; the Wazuh platform is containerized via Docker Compose. Custom detection rules were written in XML to translate raw events into actionable security alerts, and end-to-end testing validated each monitored scenario.
-
-> 📄 Full technical report (architecture, UML diagrams, detection rules, dashboard screenshots) available on request.
-
----
-
-### 🎯 Currently Learning
-
-```
-Pre Security          [██████████████████████████] 100% ✅
-Cyber Security 101     [██████████░░░░░░░░░░░░░░░░]  in progress
-```
-
----
-
-📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/abdelghafour-kaaious-302982372)
+</div>
